@@ -12,7 +12,7 @@ import {
 } from "lucide-react"
 import { AlbertLogo } from "@/components/albert-logo"
 import { CampaignEmail } from "@/components/campaign-email"
-import { useLang } from "@/components/lang"
+import { LangToggle, useLang } from "@/components/lang"
 import { mailDict } from "@/lib/email-i18n"
 import { cn } from "@/lib/utils"
 
@@ -90,6 +90,7 @@ export function GmailSimulation() {
             <div className="flex h-12 items-center gap-3 rounded-full px-4" style={{ background: G.search }}>
               <Menu className="size-5" style={{ color: G.sub }} />
               <span className="flex-1 text-[15px]" style={{ color: G.sub }}>{g.search}</span>
+              <LangToggle tone="dark" />
               <Avatar letter="E" color="#7b1fa2" size={30} />
             </div>
           </div>
