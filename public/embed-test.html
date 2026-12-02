@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test du plugin Ambassadeurs</title>
+<style>
+  body { margin: 0; font: 16px/1.6 system-ui, -apple-system, sans-serif; color: #202448; background: #f4f7fa; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 120px; }
+  code { background: #eaeff6; padding: 2px 6px; border-radius: 6px; font-size: 14px; }
+  pre { background: #202448; color: #fff; padding: 16px; border-radius: 12px; overflow-x: auto; font-size: 13px; }
+  .note { border-left: 4px solid #2EAEE0; padding: 8px 14px; background: #fff; border-radius: 0 10px 10px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Page de test du plugin</h1>
+  <p class="note">Cette page n'est pas le site d'Albert School. Elle simule une page quelconque du site pour vérifier que le plugin s'intègre correctement.</p>
+  <p>Le bouton « Parler aux étudiants » en bas à droite vient du script ci-dessous. Un lien peut aussi ouvrir la fenêtre :
+    <a href="#" data-albert-ambassadors>parler à un étudiant</a>.</p>
+  <p>Code à coller une seule fois dans le site (Webflow : Paramètres du projet, Code personnalisé, pied de page) :</p>
+  <pre>&lt;script src="https://ADRESSE-DE-LA-PLATEFORME/embed.js" defer&gt;&lt;/script&gt;</pre>
+</main>
+<script src="/embed.js" defer></script>
+</body>
+</html>

@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+data/*.sqlite*
+!.env.example
+
+# Real ambassador list: never committed (the demo uses lib/data/ambassadeurs-demo.ts).
+/lib/data/ambassadeurs.csv
+/data/

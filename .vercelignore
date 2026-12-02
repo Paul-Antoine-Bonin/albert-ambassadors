@@ -1,0 +1,6 @@
+# Never upload local data: the public demo uses fictional students (lib/data/ambassadeurs-demo.ts).
+/data
+/lib/data/ambassadeurs.csv
+.env*.local
+node_modules
+.next
